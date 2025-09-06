@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Servicios Gutiérrez — Soporte & Desarrollo de Software</title>
+  <meta name="description" content="Servicios Gutiérrez: soporte técnico, desarrollo de software (.NET/JS), automatizaciones y asesoría tecnológica para pymes y personas.">
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon.png" type="image/png">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <!-- Open Graph / SEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Servicios Gutiérrez — Soporte & Desarrollo" />
+  <meta property="og:description" content="Soporte técnico y desarrollo de software (.NET/JS). Atención remota, links de pago Wompi y WhatsApp Business." />
+  <meta property="og:image" content="assets/img/og-image.png" />
+  <meta property="og:locale" content="es_CO" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">
+        <img src="assets/img/logo.svg" width="36" height="36" alt="Logo Servicios Gutiérrez">
+        <h1>Servicios Gutiérrez</h1>
+        <span class="pill">Soporte & Desarrollo</span>
+      </div>
+      <div class="cta-group">
+        <a class="btn btn-ghost" href="#servicios">Servicios</a>
+        <a class="btn btn-primary" href="#contacto">Agendar</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-grid">
+        <div>
+          <span class="badge" title="Atención remota y presencial">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 5h18v10H3z" stroke="#22d3ee"/><path d="M7 19h10" stroke="#22d3ee"/></svg>
+            Atención remota y por horas
+          </span>
+          <h2>Soporte técnico y desarrollo de software <span class="brand-cyan">.NET / JS</span></h2>
+          <p class="muted">Diagnóstico, corrección de errores, automatizaciones, integraciones y asesoría para pymes y profesionales. Pagos con Wompi y contacto por WhatsApp.</p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="#" id="btnWompi">Pagar con Wompi</a>
+            <a class="btn btn-ghost" href="#" id="btnWhats">Chatear por WhatsApp</a>
+          </div>
+          <div class="kpi">
+            <div class="card tile"><div class="big">+3</div><div class="muted">años de experiencia</div></div>
+            <div class="card tile"><div class="big">.NET / SQL</div><div class="muted">Back & DB</div></div>
+            <div class="card tile"><div class="big">JS / React</div><div class="muted">Front & Apps</div></div>
+          </div>
+        </div>
+        <div>
+          <div class="card p-18">
+            <h3 class="m-0 mb-8">Comprobante y factura</h3>
+            <p class="muted m-0 mb-10">Cada servicio se entrega con evidencias técnicas y comprobante del pago.</p>
+            <ul class="muted list m-0 mb-6">
+              <li>Atención en menos de 24h (agenda disponible)</li>
+              <li>Sesiones remotas por Google Meet / AnyDesk</li>
+              <li>Confidencialidad y buenas prácticas</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="servicios">
+      <h2 class="m-0 mb-14">Servicios</h2>
+      <div class="services">
+        <div class="card service p-18">
+          <h3>Asesoría técnica</h3>
+          <p class="muted">Diagnóstico y guía para tomar decisiones técnicas, estimaciones y roadmap.</p>
+        </div>
+        <div class="card service p-18">
+          <h3>Soporte & bugfix</h3>
+          <p class="muted">Corrección de errores en .NET/ASP.NET, SQL Server, Kendo UI y JS.</p>
+        </div>
+        <div class="card service p-18">
+          <h3>Automatizaciones</h3>
+          <p class="muted">Scripts, tareas programadas, integraciones con APIs y reportes.</p>
+        </div>
+        <div class="card service p-18">
+          <h3>Frontend / React</h3>
+          <p class="muted">Dashboards, formularios y sitios rápidos con diseño responsive.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2 class="m-0 mb-14">Por qué elegirnos</h2>
+      <div class="features">
+        <div class="card feature p-18">
+          <h3>Pago seguro</h3>
+          <p class="muted">Links Wompi y recibos de pago. Transparencia de punta a punta.</p>
+        </div>
+        <div class="card feature p-18">
+          <h3>Entrega técnica</h3>
+          <p class="muted">Evidencias, cambios versionados y notas de implementación.</p>
+        </div>
+        <div class="card feature p-18">
+          <h3>Atención humana</h3>
+          <p class="muted">Comunicación clara y seguimiento hasta la solución.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="contacto">
+      <h2 class="m-0 mb-14">Contacto</h2>
+      <div class="contact">
+        <form class="card p-18" onsubmit="return sendMail(event)">
+          <div class="grid-2 gap-12">
+            <input id="name" placeholder="Tu nombre" required>
+            <input id="email" type="email" placeholder="Tu correo" required>
+          </div>
+          <div class="mt-12"><textarea id="msg" placeholder="Cuéntame brevemente tu necesidad"></textarea></div>
+          <div class="cta-group mt-12">
+            <button class="btn btn-primary" type="submit">Enviar</button>
+            <a class="btn btn-ghost" href="#" id="btnWhats2">WhatsApp</a>
+          </div>
+          <p class="muted mt-10">Al enviar aceptas recibir respuesta por correo o WhatsApp.</p>
+        </form>
+        <div class="card p-18">
+          <h3>Datos</h3>
+          <p class="muted">Servicios Gutiérrez · Medellín, Colombia</p>
+          <p class="muted">WhatsApp: <a href="#" id="waInline">+57 318 389 2373</a></p>
+          <p class="muted">Correo: <a href="mailto:contacto@ejemplo.com">Contacto@ServiciosGutierrez.com</a></p>
+          <div class="cta-group mt-12">
+            <a class="btn btn-primary" href="#" id="btnWompi2">Pagar ahora</a>
+            <a class="btn btn-ghost" href="#" id="btnWhats3">Chatear</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <small>© <span id="year"></span> Servicios Gutiérrez. Todos los derechos reservados.</small>
+      <small class="muted">Sitio estático. Última actualización <span id="updated"></span>.</small>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
